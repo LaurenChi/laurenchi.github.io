@@ -1,0 +1,18 @@
+# Edit this file to change the landing page. No HTML needed.
+name: Lauren
+tagline: I specialize in cyber security and sometimes go on side quests to do cool stuff.
+# Drop a photo in assets/images/ and put its path here (e.g. /assets/images/avatar.jpg).
+# Leave empty to show your first initial instead.
+avatar: ""
+# Icons available: github, linkedin, email, rss. Anything else shows a generic link icon.
+links:
+  - { label: GitHub, icon: github, url: "https://github.com/LaurenChi" }
+  - { label: RSS, icon: rss, url: "/feed.xml" }
+  # - { label: Email, icon: email, url: "mailto:you@example.com" }
+  # - { label: LinkedIn, icon: linkedin, url: "https://linkedin.com/in/your-name" }
+# Small tags under your tagline (placeholders, change freely).
+topics:
+  - CTFs
+  - Web security
+  - Writeups
+posts_on_home: 5
