@@ -58,3 +58,9 @@ pre code, pre code.hljs { color: var(--text); background: none; padding: 0; }
 /* Share buttons */
 .share-links #share-buttons > div > svg { fill: var(--muted); }
 .share-links #share-buttons > div:hover > svg { fill: var(--accent); }
+
+/* Table of contents: a row of pills */
+.post-content ul.toc { list-style: none; margin: 0 0 2rem; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.post-content ul.toc a { display: block; font: .85rem var(--font-mono); padding: .25rem .8rem; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line); }
+.post-content ul.toc a:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); text-decoration: none; }
