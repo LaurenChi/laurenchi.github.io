@@ -1,28 +1,3 @@
-@font-face {
-  font-family: "OpenSans-Light";
-  src: url("fonts/OpenSans-Light.ttf");
-}
-
-@font-face {
-  font-family: "OpenSans-Regular";
-  src: url("fonts/OpenSans-Regular.ttf");
-}
-
-@font-face {
-  font-family: "Ubuntu-Bold";
-  src: url("fonts/Ubuntu-Bold.ttf");
-}
-
-hr {
-  margin-top: 30px;
-  margin-bottom: 20px;
-  font-family: Ubuntu-Bold;
-}
-
-p {
-  font-family: OpenSans-Light;
-}
-
 /* Post navigation links */
 .post_navi {
   display: flex;
@@ -31,7 +6,7 @@ p {
 .post_navi-label {
   font-size: 0.8em;
   opacity: 0.5;
-  font-family: Roboto
+  font-family: var(--font-mono);
 }
 
 .post_navi .post_navi-item {
@@ -65,22 +40,21 @@ p {
   opacity: 0.3;
 }
 
-img {
-  margin: 10px;
-}
+img { max-width: 100%; height: auto; margin: 10px 0; border-radius: 8px; }
+.post-content img { border: 1px solid var(--line); }
 
-.site-title {
-  font-family: Ubuntu-Bold;
-}
+/* Post and page titles */
+.post-header { padding-bottom: .8rem; border-bottom: 1px solid var(--line); margin-bottom: 1rem; }
+h1.post-title { font: 800 clamp(2rem, 5vw, 2.8rem)/1.15 var(--font-head); }
+.post-content h2, .post-content h3 { margin-top: 2rem; }
 
-code {
-  font-family: OpenSans-Regular;
-  color: #eba121;
-  text-shadow: rgba(255,162,0,0.9) 0px 0px 39px; 
-}
+/* Code */
+code { font-size: .9em; color: var(--accent-2); }
+pre code, pre code.hljs { color: var(--text); background: none; padding: 0; }
+.hljs-comment, .hljs-quote { color: var(--muted); font-style: italic; }
+.hljs-keyword, .hljs-built_in, .hljs-selector-tag, .hljs-title { color: var(--accent); }
+.hljs-string, .hljs-number, .hljs-literal, .hljs-attr { color: var(--accent-2); }
 
-.hljs {
-  font-family: OpenSans-Regular;
-  color: #eba121;
-  text-shadow: None; 
-}
+/* Share buttons */
+.share-links #share-buttons > div > svg { fill: var(--muted); }
+.share-links #share-buttons > div:hover > svg { fill: var(--accent); }
