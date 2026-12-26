@@ -1,28 +1,40 @@
 ---
-layout: default 
---- 
+layout: default
+---
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}">
 {% assign p = site.data.profile %}
-{%- if p.avatar and p.avatar != "" -%} {{ p.name }} {%- else -%}{{ p.name | slice: 0 }}{%- endif -%}
-{{ p.name }}
+<section class="hero">
+  <div class="avatar">
+    {%- if p.avatar and p.avatar != "" -%}
+      <img src="{{ p.avatar | relative_url }}" alt="{{ p.name }}">
+    {%- else -%}{{ p.name | slice: 0 }}{%- endif -%}
+  </div>
+  <div class="hero-text">
+    <h1>{{ p.name }}</h1>
+    <p class="tagline">{{ p.tagline }}</p>
+    <ul class="icon-links">
+      {%- for link in p.links -%}
+      <li><a href="{% if link.url contains '://' or link.url contains 'mailto:' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}" aria-label="{{ link.label }}" title="{{ link.label }}">{% include icon.html name=link.icon %}</a></li>
+      {%- endfor -%}
+    </ul>
+    {%- if p.topics -%}
+    <ul class="chips">{% for t in p.topics %}<li>{{ t }}</li>{% endfor %}</ul>
+    {%- endif -%}
+  </div>
+</section>
 
-{{ p.tagline }}
-
-    {%- for link in p.links -%}
-    {% include icon.html name=link.icon %}
-    {%- endfor -%} 
-
-{%- if p.topics -%}
-
-    {% for t in p.topics %}
-    {{ t }}
-    {% endfor %}
-
-{%- endif -%}
-Latest posts Blog archive
-
-    {%- for post in site.posts limit: p.posts_on_home -%}
-    {{ post.date | date: "%b %-d, %Y" }}
-    {{ post.title | escape }}
-
-    {{ post.description | default: post.excerpt | strip_html | strip | truncate: 140 }}
-    {%- endfor -%} 
+<h2 class="section-title">Latest posts <a href="{{ '/archive.html' | relative_url }}">Blog archive</a></h2>
+<ul class="post-list">
+  {%- for post in site.posts limit: p.posts_on_home -%}
+  <li class="post-row">
+    <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+    <div>
+      <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      <p class="post-excerpt">{{ post.description | default: post.excerpt | strip_html | strip | truncate: 140 }}</p>
+    </div>
+  </li>
+  {%- endfor -%}
+</ul>
