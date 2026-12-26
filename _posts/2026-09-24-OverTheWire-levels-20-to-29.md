@@ -1,6 +1,7 @@
 ---
 tags: CTFs
 ---
+{% raw %}
 # OverTheWire's Natas - Challenges 20-29 Writeups
 > Another run!
 
@@ -8,6 +9,7 @@ tags: CTFs
 Using the creds we got from Natas 19 we're met with Natas 20:
 <img width="622" height="231" alt="image" src="https://github.com/user-attachments/assets/fb72c48a-2147-4b2f-b091-489fe021c9b7" /><br/>
 Source code is as follows:
+
 ```
 <?php
 
@@ -131,3 +133,4 @@ Using `debug` again, this netted the following:
 The length is still the entire command's length, but a value is missing in the name. Playing around with this for a while I couldn't figure out a way to use this to my adventure. Let's step back for a moment - I can also change the SID through my cookies, but we can use it for path traversal since characters other than the following are banned:
 `1234567890qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM-` 
 I found the inclusion of `-` odd.
+{% endraw %}
