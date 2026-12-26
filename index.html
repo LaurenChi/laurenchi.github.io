@@ -1,4 +1,7 @@
---- layout: default --- {% assign p = site.data.profile %}
+---
+layout: default 
+--- 
+{% assign p = site.data.profile %}
 {%- if p.avatar and p.avatar != "" -%} {{ p.name }} {%- else -%}{{ p.name | slice: 0 }}{%- endif -%}
 {{ p.name }}
 
