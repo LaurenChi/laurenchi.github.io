@@ -5,16 +5,17 @@ tags: CTFs
 > We're back solving these, and it sure does prove a tad more difficult.
 
 ### Table of Contents
-- [Natas10](#Natas10)
-- [Natas11](#Natas11)
-- [Natas12](#Natas12)
-- [Natas13](#Natas13)
-- [Natas14](#Natas14)
-- [Natas15](#Natas15)
-- [Natas16](#Natas16)
-- [Natas17](#Natas17)
-- [Natas18](#Natas18)
-- [Natas19](#Natas19)
+- [Natas10](#natas-10)
+- [Natas11](#natas-11)
+- [Natas12](#natas-12)
+- [Natas13](#natas-13)
+- [Natas14](#natas-14)
+- [Natas15](#natas-15)
+- [Natas16](#natas-16)
+- [Natas17](#natas-17)
+- [Natas18](#natas-18)
+- [Natas19](#natas-19)
+{: .toc}
 
 ### Natas 10
 
