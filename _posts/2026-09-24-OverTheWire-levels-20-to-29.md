@@ -1,8 +1,9 @@
 ---
 tags: CTFs
 ---
-{% raw %}
+
 # OverTheWire's Natas - Challenges 20-29 Writeups
+{% raw %}
 > Another run!
 
 ### Natas 20
