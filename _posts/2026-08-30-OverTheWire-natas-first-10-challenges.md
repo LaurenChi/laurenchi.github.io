@@ -6,16 +6,17 @@ tags: CTFs
 > I've recently been introduced to OverTheWire's Natas challenges. They seem fun to take a crack at and write about, so let's start with the first 10 probably easier ones.
 
 ## Table of Contents
-- [Natas0](#Natas0)
-- [Natas1](#Natas1)
-- [Natas2](#Natas2)
-- [Natas3](#Natas3)
-- [Natas4](#Natas4)
-- [Natas5](#Natas5)
-- [Natas6](#Natas6)
-- [Natas7](#Natas7)
-- [Natas8](#Natas8)
-- [Natas9](#Natas9)
+- [Natas0](#natas-0)
+- [Natas1](#natas-1)
+- [Natas2](#natas-2)
+- [Natas3](#natas-3)
+- [Natas4](#natas-4)
+- [Natas5](#natas-5)
+- [Natas6](#natas-6)
+- [Natas7](#natas-7)
+- [Natas8](#natas-8)
+- [Natas9](#natas-9)
+{: .toc}
 
 ### Natas 0
 
